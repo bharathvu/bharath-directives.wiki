@@ -6,7 +6,7 @@
 
 * Refer the directive.js within your index file
 
-        <script src="bower_components/bharath-directives/directive.js"></script>
+        <script src="bower_components/bharath-directives/search.js"></script>
 
 * Inject the component module into your main module
 
