@@ -39,9 +39,8 @@
         grunt.loadNpmTasks('grunt-text-replace');
 
 
-* update package.json with dependency 'grunt-text-replace'
-
-
 * Don't forget to register NpmTask
 
         grunt.registerTask('default', ['replace']);
+
+* update package.json with dependency 'grunt-text-replace'
