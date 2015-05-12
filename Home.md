@@ -21,3 +21,24 @@
 * Use the directive
 
         <country-search></country-search>
+
+* Move the env.json file to the directory where Gruntfile.js is located
+
+* Add the script to your Gruntfile.js
+
+    grunt.initConfig({
+        replace: {
+            example: {
+                src: ['*.txt'], // source files array (supports minimatch) 
+                dest: 'new.txt', // destination directory or file 
+                //overwrite: true,
+                replacements: grunt.file.readJSON('dev.js')
+            }
+        }
+    });
+
+    grunt.loadNpmTasks('grunt-text-replace');
+
+* Don't forget to register NpmTask
+
+    grunt.registerTask('default', ['replace']);
