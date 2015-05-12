@@ -43,4 +43,9 @@
 
         grunt.registerTask('default', ['replace']);
 
-* update package.json with dependency 'grunt-text-replace'
+* update package.json with dev dependency 
+        "devDependencies": {
+            'grunt-...',
+            'grunt-...',
+            'grunt-text-replace'
+        }
