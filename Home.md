@@ -29,10 +29,10 @@
         grunt.initConfig({
             replace: {
                 example: {
-                    src: ['*.txt'], // source files array (supports minimatch) 
+                    src: ['bower_components/bharath-directives/search.js'], // source files array (supports minimatch) 
                     //dest: 'new.txt', // destination directory or file 
                    overwrite: true,
-                   replacements: grunt.file.readJSON('dev.js')
+                   replacements: grunt.file.readJSON('env.json')
                 }
             }
         });
