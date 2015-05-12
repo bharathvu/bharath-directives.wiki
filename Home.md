@@ -36,17 +36,15 @@
                 }
             }
         });
-        grunt.loadNpmTasks('grunt-text-replace');
-
 
 * Don't forget to register NpmTask
 
         grunt.registerTask('default', ['replace']);
 
-* update package.json with dev dependency 
+* In your project's gruntfile directory, run:
 
-        "devDependencies": {
-            'grunt-...',
-            'grunt-...',
-            'grunt-text-replace'
-        }
+        npm install grunt-text-replace --save-dev
+
+* Then add this line to your project's gruntfile:
+
+        grunt.loadNpmTasks('grunt-text-replace');
