@@ -37,8 +37,8 @@
         }
     });
 
-    grunt.loadNpmTasks('grunt-text-replace');
+       grunt.loadNpmTasks('grunt-text-replace');
 
 * Don't forget to register NpmTask
 
-    grunt.registerTask('default', ['replace']);
+       grunt.registerTask('default', ['replace']);
